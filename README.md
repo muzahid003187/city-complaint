@@ -4,6 +4,12 @@ A full-stack city complaint platform. Citizens report road, water,
 electricity and waste problems, and track them until they are resolved.
 Admins manage complaints and update their status.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://city-complaint.vercel.app
+- **Backend API (Render):** https://city-complaint.onrender.com
+- **API Docs (Swagger):** https://city-complaint.onrender.com/docs
+
 ## Project Structure
 
 ```text

@@ -27,6 +27,8 @@ In production, set `DATABASE_URL` to PostgreSQL (Neon/Supabase/Render).
 
 ## Deploy (Render)
 
+- Live API: https://city-complaint.onrender.com
+- Live API Docs: https://city-complaint.onrender.com/docs
 - Build command: `pip install -r requirements.txt`
 - Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
 - Environment: `DATABASE_URL`, `SECRET_KEY`, `FRONTEND_URL`

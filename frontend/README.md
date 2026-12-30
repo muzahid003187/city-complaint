@@ -24,6 +24,7 @@ Open http://localhost:5173 (backend must be running on http://127.0.0.1:8000).
 
 ## Deploy (Vercel / Netlify)
 
+- Live Site: https://city-complaint.vercel.app
 - Build command: `npm run build`
 - Output folder: `dist`
 - Environment: `VITE_API_URL` = live backend URL (Render)
